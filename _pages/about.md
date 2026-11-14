@@ -225,6 +225,7 @@ I received my bachelor's degree from Fujian Normal University and my Ph.D. from 
 # Recent News
 
 <ul class="news-list">
+  <li><span class="news-date">2026.11</span><span class="news-badge">NEW</span>One paper accepted by <strong>Mathematics of Operations Research</strong>.</li>
   <li><span class="news-date">2026.09</span><span class="news-badge">NEW</span>One paper accepted by <strong>Mathematics of Operations Research</strong>.</li>
   <li><span class="news-date">2026.02</span>One paper accepted by <strong>Applied Mathematical Modelling</strong>.</li>
   <li><span class="news-date">2026.01</span>One paper accepted by <strong>IMA Journal of Numerical Analysis</strong>.</li>
@@ -254,15 +255,13 @@ I received my bachelor's degree from Fujian Normal University and my Ph.D. from 
   **Kangkang Deng**, Zheng Peng, Weihe Wu, 2025.
 - [**Stochastic Momentum ADMM for nonconvex and nonsmooth optimization with application to PnP algorithm**](https://arxiv.org/abs/2504.08223)  
   **Kangkang Deng**, Shuchang Zhang, Boyu Wang, Jiachen Jin, Juan Zhou, Hongxia Wang, 2025.
-- [**Improving the communication in decentralized manifold optimization through single-step consensus and compression**](https://arxiv.org/abs/2407.08904)  
-  Jiang Hu, **Kangkang Deng**, 2024.
 
 # Publications
 
 <span class="section-lead">Selected links to papers and code are provided below. Publication years follow the journal/conference year (rather than the acceptance year) whenever a final publication year is available.</span>
 
 ### Forthcoming
-
+- [**Improving the communication in decentralized manifold optimization through single-step consensus and compression**](https://arxiv.org/abs/2407.08904) Jiang Hu, **Kangkang Deng**. *Mathematics of Operations Research*, accepted / forthcoming.
 - [**An efficient primal dual semismooth Newton method for semidefinite programming**](https://arxiv.org/abs/2504.14333)  
   Zhanwang Deng, Jiang Hu, **Kangkang Deng**, Zaiwen Wen. *Mathematics of Operations Research*, accepted / forthcoming.
 
