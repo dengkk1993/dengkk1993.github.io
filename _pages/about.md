@@ -248,7 +248,8 @@ I received my bachelor's degree from Fujian Normal University and my Ph.D. from 
 </details>
 
 # Preprints
-
+- [**Dual-Accelerated Linearized Augmented Lagrangian Method with a Constant Penalty for Nonconvex Composite Optimization**](https://arxiv.org/pdf/2611.40934)  
+  Luxuan Li, **Kangkang Deng**, Jiang Hu, Chunfeng Cui, 2026.
 - [**A Single-loop Stochastic Riemannian ADMM for Nonsmooth Optimization**](https://arxiv.org/abs/2512.22750)  
   Jiachen Jin, **Kangkang Deng**, Hongxia Wang, 2025.
 - [**Single-loop $\mathcal{O}(\epsilon^{-3})$ stochastic smoothing algorithms for nonsmooth Riemannian optimization**](https://arxiv.org/abs/2505.09485)  
