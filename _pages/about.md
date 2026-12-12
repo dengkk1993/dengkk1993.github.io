@@ -249,12 +249,19 @@ I received my bachelor's degree from Fujian Normal University and my Ph.D. from 
 </details>
 
 # Preprints
-- [**Dual-Accelerated Linearized Augmented Lagrangian Method with a Constant Penalty for Nonconvex Composite Optimization**](https://arxiv.org/pdf/2611.40934)  
+- [**A Single-Loop Projected Method for Nonconvex–Concave Minimax Optimization on Compact Manifolds**](https://arxiv.org/abs/2612.16635)  
+  Beier Chen, **Kangkang Deng**, Hongxia Wang, 2026.
+- [**An adaptive inertial proximal ADMM for nonconvex composite optimization**](https://arxiv.org/abs/2612.12654)  
+  Jiachen Jin, **Kangkang Deng**, Hongxia Wang, 2026.
+- [**Data-Driven Imaging as Fixed-Point Feasibility Problem: A Unified Projected Landweber Method with Convergence Guarantees**](https://arxiv.org/abs/2612.00861)  
+  Shuchang Zhang, **Kangkang Deng**, Xianchen Zhou, Yaoyun Zeng, Hongxia Wang, 2026.
+- [**Dual-Accelerated Linearized Augmented Lagrangian Method with a Constant Penalty for Nonconvex Composite Optimization**](https://arxiv.org/abs/2611.40934)  
   Luxuan Li, **Kangkang Deng**, Jiang Hu, Chunfeng Cui, 2026.
-- [**A Single-loop Stochastic Riemannian ADMM for Nonsmooth Optimization**](https://arxiv.org/abs/2512.22750)  
+- [**A Fixed-Penalty Linearized Augmented Lagrangian Method with Classical Multiplier Updates**](https://arxiv.org/abs/2608.19847)  
+  Benqi Liu, **Kangkang Deng**, Zichen Wang, Zaiwen Wen, 2026.
+- [**A Single-loop Stochastic Riemannian ADMM for Nonsmooth Composite Optimization**](https://arxiv.org/abs/2512.22750)  
   Jiachen Jin, **Kangkang Deng**, Hongxia Wang, 2025.
-  **Kangkang Deng**, Zheng Peng, Weihe Wu, 2025.
-- [**Stochastic Momentum ADMM for nonconvex and nonsmooth optimization with application to PnP algorithm**](https://arxiv.org/abs/2504.08223)  
+- [**Stochastic momentum ADMM for nonconvex and nonsmooth optimization with application to PnP algorithm**](https://arxiv.org/abs/2504.08223)  
   **Kangkang Deng**, Shuchang Zhang, Boyu Wang, Jiachen Jin, Juan Zhou, Hongxia Wang, 2025.
 
 # Publications
