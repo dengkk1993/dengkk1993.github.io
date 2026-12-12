@@ -226,27 +226,10 @@ I received my bachelor's degree from Fujian Normal University and my Ph.D. from 
 
 <ul class="news-list">
   <li><span class="news-date">2026.12</span><span class="news-badge">NEW</span>One paper accepted by <strong>Computational Optimization and Applications</strong>.</li>
-  <li><span class="news-date">2026.11</span><span class="news-badge">NEW</span>One paper accepted by <strong>Mathematics of Operations Research</strong>.</li>
-  <li><span class="news-date">2026.09</span><span class="news-badge">NEW</span>One paper accepted by <strong>Mathematics of Operations Research</strong>.</li>
+  <li><span class="news-date">2026.11</span><span class="news-badge">NEW</span>Two papers accepted by <strong>Mathematics of Operations Research</strong>, one in September and one in November.</li>
   <li><span class="news-date">2026.02</span>One paper accepted by <strong>Applied Mathematical Modelling</strong>.</li>
   <li><span class="news-date">2026.01</span>One paper accepted by <strong>IMA Journal of Numerical Analysis</strong>.</li>
-  <li><span class="news-date">2025.12</span>One paper accepted by <strong>Applied Numerical Mathematics</strong>.</li>
-  <li><span class="news-date">2025.09</span>One paper accepted by <strong>SIAM Review</strong>.</li>
-  <li><span class="news-date">2025.09</span>Two papers accepted by <strong>NeurIPS 2025</strong>.</li>
-  <li><span class="news-date">2025.09</span>One paper accepted by <strong>Journal of Optimization Theory and Applications</strong>.</li>
-  <li><span class="news-date">2025.09</span>One paper accepted by <strong>Numerische Mathematik</strong>.</li>
 </ul>
-
-<details class="archive-box">
-<summary>Earlier news in 2025</summary>
-<ul class="news-list">
-  <li><span class="news-date">2025.08</span>One paper accepted by <strong>Mathematics of Operations Research</strong>.</li>
-  <li><span class="news-date">2025.07</span>One paper accepted by <strong>Journal of Applied Analysis and Computation</strong>.</li>
-  <li><span class="news-date">2025.05</span>One paper accepted by <strong>Journal of Scientific Computing</strong>.</li>
-  <li><span class="news-date">2025.02</span>One paper accepted by <strong>IEEE Transactions on Automatic Control</strong>.</li>
-  <li><span class="news-date">2025.02</span>One paper accepted by <strong>Journal of the Operations Research Society of China</strong>.</li>
-</ul>
-</details>
 
 # Preprints
 - [**A Single-Loop Projected Method for Nonconvex–Concave Minimax Optimization on Compact Manifolds**](https://arxiv.org/abs/2612.16635)  
@@ -276,18 +259,22 @@ I received my bachelor's degree from Fujian Normal University and my Ph.D. from 
 
 ### 2026
 
+- [**Oracle Complexities of Augmented Lagrangian Methods for Nonsmooth Composite Optimization on a Compact Submanifold**](https://pubsonline.informs.org/doi/10.1287/moor.2024.0498)  
+  **Kangkang Deng**, Jiang Hu, Jiayuan Wu, Zaiwen Wen. *Mathematics of Operations Research*, 51(4), 2706–2732, 2026. [Code](https://github.com/KKDeng/ManIAL) <span class="pub-note">Code</span>
+- [**Decentralized Riemannian Natural Gradient Methods with Kronecker Product Approximations**](https://link.springer.com/article/10.1007/s40305-025-00583-2)  
+  Jiang Hu, **Kang-Kang Deng***, Quan-Zheng Li. *Journal of the Operations Research Society of China*, 14, 1243–1267, 2026.
 - [**SAM-DNN: Bilevel Convergent Sequential Averaging Methods with Denoising Neural Network**](https://www.sciencedirect.com/science/article/abs/pii/S0307904X26000788)  
-  Shuchang Zhang, **Kangkang Deng**, Hui Zhang, Hongxia Wang. *Applied Mathematical Modelling*, 2026.
-- [**A cut-and-project perspective for linearized Bregman iterations**](https://arxiv.org/abs/2404.09776)  
-  Yu-Hong Dai, **Kangkang Deng**, Hui Zhang. *IMA Journal of Numerical Analysis*, 2026.
-- [**The Augmented Lagrangian Methods: Overview and Recent Advances**](https://arxiv.org/abs/2510.16827)  
-  **Kangkang Deng**, Rui Wang, Zhenyuan Zhu, Junyu Zhang, Zaiwen Wen. *SIAM Review*, 2026.
-- [**Stochastic ADMM with batch size adaptation for nonconvex nonsmooth optimization**](https://arxiv.org/pdf/2505.06921)  
-  Jiachen Jin, **Kangkang Deng**, Boyu Wang, Hongxia Wang. *Applied Numerical Mathematics*, 2026.
+  Shuchang Zhang, **Kangkang Deng**, Hui Zhang, Hongxia Wang. *Applied Mathematical Modelling*, 156, Article 116817, 2026.
+- [**A cut-and-project perspective for linearized Bregman iterations**](https://doi.org/10.1093/imanum/drag022)  
+  Yu-Hong Dai, **Kangkang Deng**, Hui Zhang. *IMA Journal of Numerical Analysis*, Advance Access, 2026.
+- [**The Augmented Lagrangian Methods: Overview and Recent Advances**](https://doi.org/10.1137/24M1706153)  
+  **Kangkang Deng**, Rui Wang, Zhenyuan Zhu, Junyu Zhang, Zaiwen Wen. *SIAM Review*, 68(3), 471–576, 2026.
+- [**Stochastic ADMM with batch size adaptation for nonconvex nonsmooth optimization**](https://www.sciencedirect.com/science/article/pii/S0168927425002466)  
+  Jiachen Jin, **Kangkang Deng**, Boyu Wang, Hongxia Wang. *Applied Numerical Mathematics*, 222, 87–107, 2026.
 - [**A Novel Riemannian Conjugate Gradient Method with Iteration Complexity Guarantees**](https://www.jaac-online.com/article/doi/10.11948/20240564)  
-  Juan Zhou, **Kangkang Deng**, Hongxia Wang, Zheng Peng. *Journal of Applied Analysis and Computation*, 2026.
+  Juan Zhou, **Kangkang Deng**, Hongxia Wang, Zheng Peng. *Journal of Applied Analysis and Computation*, 16(1), 209–228, 2026.
 - [**Anderson acceleration of derivative-free projection methods for constrained monotone nonlinear equations**](https://link.springer.com/article/10.1007/s10957-025-02841-y)  
-  Jiachen Jin, Hongxia Wang, **Kangkang Deng**. *Journal of Optimization Theory and Applications*, 2026.
+  Jiachen Jin, Hongxia Wang, **Kangkang Deng**. *Journal of Optimization Theory and Applications*, 208, Article 37, 2026.
 
 ### 2025
 
@@ -297,12 +284,8 @@ I received my bachelor's degree from Fujian Normal University and my Ph.D. from 
   **Kangkang Deng**, Jiachen Jin, Jiang Hu, Hongxia Wang. *NeurIPS 2025*, 2025. [Code](https://github.com/KKDeng/Adaptive-Riemannian-ADMM) <span class="pub-note">Code</span>
 - [**Decentralized projected Riemannian gradient method for smooth optimization on compact submanifolds embedded in the Euclidean space**](https://link.springer.com/article/10.1007/s00211-025-01497-0)  
   **Kangkang Deng**, Jiang Hu. *Numerische Mathematik*, 2025.
-- [**Oracle complexities of augmented Lagrangian methods for nonsmooth manifold optimization**](https://pubsonline.informs.org/doi/abs/10.1287/moor.2024.0498)  
-  **Kangkang Deng**, Jiang Hu, Jiayuan Wu, Zaiwen Wen. *Mathematics of Operations Research*, 2025. [Code](https://github.com/KKDeng/ManIAL) <span class="pub-note">Code</span>
 - [**Inexact Riemannian Gradient Descent Method for Nonconvex Optimization with Strong Convergence**](https://link.springer.com/article/10.1007/s10915-025-02913-1)  
   Juan Zhou, **Kangkang Deng***, Hongxia Wang, Zheng Peng. *Journal of Scientific Computing*, 2025.
-- [**Decentralized Riemannian Natural Gradient Methods with Kronecker Product Approximations**](https://link.springer.com/article/10.1007/s40305-025-00583-2)  
-  Jiang Hu, **Kangkang Deng***, Quanzheng Li. *Journal of the Operations Research Society of China*, 2025.
 - [**Decentralized Projected Riemannian Stochastic Recursive Momentum Method for Nonconvex Optimization**](https://ojs.aaai.org/index.php/AAAI/article/view/33218/35373)  
   **Kangkang Deng**, Jiang Hu. *AAAI 2025*, 2025.
 - [**LDPP-MIG Detectors in Sample-Starved Nonhomogeneous Clutter**](https://ieeexplore.ieee.org/abstract/document/10909414)  
