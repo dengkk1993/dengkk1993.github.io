@@ -225,6 +225,7 @@ I received my bachelor's degree from Fujian Normal University and my Ph.D. from 
 # Recent News
 
 <ul class="news-list">
+  <li><span class="news-date">2026.12</span><span class="news-badge">NEW</span>Our paper <a href="https://openreview.net/forum?id=zUefOz3ePB">Stability and Generalization of Decentralized Riemannian Stochastic Gradient Descent</a> was accepted to <strong>ICLR 2027</strong>.</li>
   <li><span class="news-date">2026.12</span><span class="news-badge">NEW</span>One paper accepted by <strong>Computational Optimization and Applications</strong>.</li>
   <li><span class="news-date">2026.11</span><span class="news-badge">NEW</span>Two papers accepted by <strong>Mathematics of Operations Research</strong>, one in September and one in November.</li>
   <li><span class="news-date">2026.02</span>One paper accepted by <strong>Applied Mathematical Modelling</strong>.</li>
@@ -252,6 +253,8 @@ I received my bachelor's degree from Fujian Normal University and my Ph.D. from 
 <span class="section-lead">Selected links to papers and code are provided below. Publication years follow the journal/conference year (rather than the acceptance year) whenever a final publication year is available.</span>
 
 ### Forthcoming
+- [**Stability and Generalization of Decentralized Riemannian Stochastic Gradient Descent**](https://openreview.net/forum?id=zUefOz3ePB)  
+  Juan Zhou, **Kangkang Deng**. *ICLR 2027*, accepted / forthcoming.
 -  [**A single-loop $\mathcal{O}(\epsilon^{-3})$ stochastic smoothing algorithm for nonsmooth optimization on Riemannian manifolds**](https://arxiv.org/abs/2505.09485) **Kangkang Deng**, Weihe Wu, Zheng Peng.  *Computational Optimization and Applications*, accepted / forthcoming.
 - [**Improving the communication in decentralized manifold optimization through single-step consensus and compression**](https://arxiv.org/abs/2407.08904) Jiang Hu, **Kangkang Deng**. *Mathematics of Operations Research*, accepted / forthcoming.
 - [**An efficient primal dual semismooth Newton method for semidefinite programming**](https://arxiv.org/abs/2504.14333)  
